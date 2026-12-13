@@ -181,7 +181,7 @@
         </p>
 
         <div class="author">
-            ✨ Created By - Basavaraju V
+            ✨ Created By - Basava
         </div>
 
         <div class="footer">

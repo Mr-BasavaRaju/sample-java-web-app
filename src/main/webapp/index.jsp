@@ -181,7 +181,7 @@
         </p>
 
         <div class="author">
-            ✨ Created By - Java Home coud 
+            ✨ Created By - Java Home Cloud 
         </div>
 
         <div class="footer">

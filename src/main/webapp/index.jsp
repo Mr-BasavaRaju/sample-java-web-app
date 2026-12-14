@@ -4,7 +4,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>DevOps | Welcome</title>
+    <title>AWS & DevOps | Welcome</title>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 

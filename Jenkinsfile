@@ -4,7 +4,7 @@ pipeline {
         stage ("Build") {
             steps {
                 echo "git checkout"
-                echo "mvn Build Happenin Here"
+                echo "mvn Build Happening Here"
             }
         }
         stage ("Deploy") {
